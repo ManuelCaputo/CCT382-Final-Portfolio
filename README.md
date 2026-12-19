@@ -20,28 +20,28 @@ Defend your carriage from monsters through three nights. Between nights, return 
 ### Aim
 Hold right click to aim. The camera zooms in and the cowboy raises his revolver. You can only fire while aiming.
 
-![Player aiming](docs/PlayerAim.gif)
+<img src="Gifs/PlayerAim.gif" width="500" alt="Player aiming">
 
 ### Shoot
 Left click while aiming to fire. Six rounds per magazine, so reload with R, or let it auto-reload when empty. Bullets are real projectiles, and shot, reload and hit sounds vary in clip, pitch and volume. Each shot has a muzzle flash and a light. Targets flash and dissolve when destroyed.
 
-![Player shooting](docs/PlayerShoot.gif)
+<img src="Gifs/PlayerShoot.gif" width="500" alt="Player shooting">
 
 ### Dodge Roll
 Press Q to roll in the direction you are moving. You cannot be hurt during the first moments of the roll, so use it to escape monsters that get too close.
 
-![Player rolling](docs/PlayerRoll.gif)
+<img src="Gifs/PlayerRoll.gif" width="500" alt="Player rolling">
 
 ### Horse
 Press H to summon a horse. It makes you much faster and gives you unlimited ammo with no reloading, but only for a limited time, followed by a cooldown. The Horse Ability Duration upgrade makes it last longer.
 
 Walking:
 
-![Horse walking](docs/HorseWalk.gif)
+<img src="Gifs/HorseWalk.gif" width="500" alt="Horse walking">
 
 Hold Shift to gallop:
 
-![Horse galloping](docs/HorseRun.gif)
+<img src="Gifs/HorseRun.gif" width="500" alt="Horse galloping">
 
 ### Nights and Upgrades
 You start with $100 and earn $100 per night. The sheriff sells three one-time upgrades for $100 each: Gun Damage, Carriage Durability and Horse Ability Duration. Walk to the carriage and press E to start the next night.
